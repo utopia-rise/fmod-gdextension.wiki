@@ -8,3 +8,4 @@
    * [Sound](https://github.com/utopia-rise/fmod-gdnative/wiki/Sound)
 * [Export](https://github.com/utopia-rise/fmod-gdnative/wiki/Exporting-from-Godot)
 * [Compile](https://github.com/utopia-rise/fmod-gdnative/wiki/Compiling-Sources)
+* [Compatibility](https://github.com/utopia-rise/fmod-gdnative/wiki/Compatibility)
