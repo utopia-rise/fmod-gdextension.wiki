@@ -8,13 +8,9 @@
     |           └── specific platform fmod api goes here
     ├── godot-cpp (gdnative bindings, consider using a git submodule)
     └── fmod-gdnative (this repo, consider using it as a submodule of you GDNatives repo)
-        ├── CMakeLists.txt (Here for CLion)
-        ├── LICENSE
-        ├── README.md
-        ├── SConstruct (here to build on Windows, Linux, OSX and IOS
-        ├── godot_fmod.h
-        ├── godot_fmod.cpp
-        └── gdlibrary.cpp
+        ├── src
+        ├── demo
+        └── others files/folders
 ```
 
 If you look at [Sconstruct](SConstruct) script, you'll see that it refers to libraries that are in path relatives to
