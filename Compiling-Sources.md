@@ -31,9 +31,6 @@ Feel free to modify SConstruct according to your project structure.
 Sconstruct.
 
 ## Building the GDNative
-
-Current CI status : ![CI status](https://travis-ci.com/utopia-rise/fmod-gdnative.svg?branch=master)
-
 ### Building GDNative API bindings
 
 To Build GDNative bindings you can follow [this tutorial from godot official documentation](https://docs.godotengine.org/en/3.1/tutorials/plugins/gdnative/gdnative-cpp-example.html#building-the-c-bindings).
