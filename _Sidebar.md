@@ -2,7 +2,7 @@
 * [Setup](https://github.com/utopia-rise/fmod-gdnative/wiki/Setup)
 * [General Workflow](https://github.com/utopia-rise/fmod-gdnative/wiki/General-Workflow)
    * [System](https://github.com/utopia-rise/fmod-gdnative/wiki/System)
-   * [Banks](https://github.com/utopia-rise/fmod-gdnative/wiki/Banks)
+   * [Banks](https://github.com/utopia-rise/fmod-gdnative/wiki/Bank)
    * [Event Instance](https://github.com/utopia-rise/fmod-gdnative/wiki/EventInstance)
    * [Bus, VCA, EventDescription](https://github.com/utopia-rise/fmod-gdnative/wiki/Bus,-VCA-and-EventDescription)
    * [Sound](https://github.com/utopia-rise/fmod-gdnative/wiki/Sound)
