@@ -1,5 +1,6 @@
 * [Home](https://github.com/utopia-rise/fmod-gdnative/wiki)
 * [Setup](https://github.com/utopia-rise/fmod-gdnative/wiki/Setup)
+* [Function List](https://github.com/utopia-rise/fmod-gdnative/wiki/Function-List)
 * [General Workflow](https://github.com/utopia-rise/fmod-gdnative/wiki/General-Workflow)
    * [System](https://github.com/utopia-rise/fmod-gdnative/wiki/System)
    * [Banks](https://github.com/utopia-rise/fmod-gdnative/wiki/Bank)
