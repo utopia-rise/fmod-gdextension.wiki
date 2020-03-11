@@ -1,4 +1,4 @@
-Most functions are used in the exact same way than in C++ so you can refere to the official FMOD documentation in that case.
+Most functions are used in the exact same way than in C++ so you can refer to the official FMOD documentation in that case.
 ***
 * GDScript: **func init(numOfChannels: int, studioFlag: int, fmodFlag: int) -> void**
 * API sibling: [Studio::System::initialize](https://www.fmod.com/resources/documentation-api?version=1.10&page=content/generated/FMOD_Studio_System_Initialize.html)
