@@ -1,4 +1,7 @@
-This wiki aims to help you understand how the Fmod Gdnative plugin for the Godot Engine works. 
-You must already be familiar with both Fmod and Godot to begin with.
+Documentation from the project can't be found here: 
 
-Most of the FMOD functions useables in GdScript are just straight wrapper of the original FMOD API so the FMOD documentation still applies.
+https://fmod-gdextension.readthedocs.io/en/latest/
+
+Do have a better understanding of FMOD itself and how it work internally, you can check their official documentation:
+
+https://www.fmod.com/docs/2.03/api/studio-api-getting-started.html
